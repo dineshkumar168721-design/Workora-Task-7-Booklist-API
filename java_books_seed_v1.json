@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "publishedYear": 1813,
+    "genre": "Novel"
+  },
+  {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "publishedYear": 1818,
+    "genre": "Science fiction"
+  },
+  {
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "publishedYear": 1859,
+    "genre": "Historical novel"
+  },
+  {
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "publishedYear": 1892,
+    "genre": "Detective stories"
+  },
+  {
+    "title": "Godan",
+    "author": "Premchand",
+    "publishedYear": 1936,
+    "genre": "Novel"
+  },
+  {
+    "title": "Malgudi Days",
+    "author": "R. K. Narayan",
+    "publishedYear": 1943,
+    "genre": "Short stories"
+  },
+  {
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "publishedYear": 1943,
+    "genre": "Novella"
+  },
+  {
+    "title": "Nineteen Eighty-Four",
+    "author": "George Orwell",
+    "publishedYear": 1949,
+    "genre": "Dystopian novel"
+  },
+  {
+    "title": "Train to Pakistan",
+    "author": "Khushwant Singh",
+    "publishedYear": 1956,
+    "genre": "Historical novel"
+  },
+  {
+    "title": "The Guide",
+    "author": "R. K. Narayan",
+    "publishedYear": 1958,
+    "genre": "Novel"
+  },
+  {
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "publishedYear": 1958,
+    "genre": "Novel"
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "publishedYear": 1960,
+    "genre": "Novel"
+  }
+]
